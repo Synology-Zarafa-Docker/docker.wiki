@@ -1,4 +1,4 @@
-Page to brainstorm for requirements of the image.
+Page to brainstorm on requirements for the image.
 
 - should be available from the Docker Hub (for easy installation)
 - Use LDAP for user management
