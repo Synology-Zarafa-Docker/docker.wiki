@@ -1,0 +1,9 @@
+Page to brainstorm for requirements of the image.
+
+- should be available from the Docker Hub (for easy installation)
+- Use LDAP for user management
+ - focus on using ldap server of synology?
+- Should include Z-Push
+ - At least Z-Push should be available from an SSL enabled vhost from Synology (Port 443 for outside access, reverse proxy)
+- should use "Zarafa for home" packages for Outlook access
+ - users need to give login credentials for portal.zarafa.com at start to download packages
