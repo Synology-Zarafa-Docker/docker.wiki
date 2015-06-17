@@ -7,3 +7,8 @@ Page to brainstorm on requirements for the image.
  - At least Z-Push should be available from an SSL enabled vhost from Synology (Port 443 for outside access, reverse proxy)
 - should use "Zarafa for home" packages for Outlook access
  - users need to give login credentials for portal.zarafa.com at start to download packages
+
+- Use a "companion app" to setup LDAP and create the vhost for the reverse proxy?
+ - Make the companion app conflict with the default mail station?
+
+- How to handle mail workflow?
