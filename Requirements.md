@@ -3,10 +3,10 @@
 ### Design Principles:
 - Simple Rollout: available from the Docker Hub and Community Package Hub for Synology (SPK signed packages by cphub.net)
 - Segregate App & Data: mount database home, attachments area and key log files by "-v" option into Docker container
-- Modular Staggered Approach: SPK prepares mounts for guest container, downloads Docker image, adds config collected by GUI etc.
+- Modular Staggered Approach: SPK prepares mounts for guest container, downloads Dockerfile, adds config collected by GUI into the container and starts it
 - Recoverability: provide provide database backup, restore and replication option for our precious mail data
 
-> @fbartels: For rollout via Docker Hub I get the feeling, that this should not be the goal after all. I looked at the other Docker Apps available on the Synology App Center and they also seem to provide an spk that fetches and starts the container. As well as deals with persistent data. @vbettag: captured in design principles: we use Docker definition file to build on Synology.
+> @fbartels: For rollout via Docker Hub I get the feeling, that this should not be the goal after all. I looked at the other Docker Apps available on the Synology App Center and they also seem to provide an spk that fetches and starts the container. As well as deals with persistent data. @vbettag: captured in design principles: we use Dockerfile to build on Synology.
 
 ### Features and Modules:
 - should have automatic Synology Mailserver Postfix integration (aka integrate ToBoso Z-Pull-V-Mail)
