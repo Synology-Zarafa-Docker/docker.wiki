@@ -21,7 +21,7 @@
 ### Database Specifics:
 - should have advanced option to run on nativ mySQL / mariadb as zarafa with own user and password; default: mySQL in Docker
 
-> @fbartels: I am against idea using Synology mySql. Zarafa benefits a lot from tuning the database, were as (especially for beginners). Tuning the built in database can be hard (recreating innodb_log_file's for example). @vbettag: OK: by Default we ship a database server as well.
+> @fbartels: I am against idea using Synology mySql. Zarafa benefits a lot from tuning the database, were as (especially for beginners) tuning the built in database can be hard (recreating innodb_log_file's for example). @vbettag: OK: by Default we ship a database server as well.
 
 - should mount Docker database home from "/var/services/mysql-zarafa-docker" to maintain common place plus segregate app & data
 - should have default mysql backup script to run daily / weekly on Synology / SPK bin level (reuse, merge TosoBoso & fbartels scripts)
