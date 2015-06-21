@@ -38,6 +38,8 @@
 ### Misc & Other Considerations:
 - should take care of Z-Push shortcoming with stalled processes due to php-fpm memory setting (verify if Synology limitation applies for nginx)
   (http://www.synology-forum.de/showthread.html?61484-Z-Push-verursacht-Probleme-mit-PHP-FPM-%28Webserver-Blockierung%29&p=491878#post491878)
+> should not be an issue as we use Z-Push in Docker container (to be verified, might have deja vue)
+
 - Use a "companion app" to setup LDAP and create the vhost for the reverse proxy? Make the companion app conflict with the default mail station?
 - Or create by SPK install scripts the reverse proxy with directory settings in .hhtpaccess to "zarafa" & "z-push"
 - How to handle mail workflow?
