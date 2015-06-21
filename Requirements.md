@@ -6,7 +6,7 @@
 - Modular Staggered Approach: SPK prepares mounts for guest container, downloads Dockerfile, adds config collected by GUI into the container and starts it
 - Recoverability: provide provide database backup, restore and replication option for our precious mail data
 
-> @fbartels: For rollout via Docker Hub I get the feeling, that this should not be the goal after all. I looked at the other Docker Apps available on the Synology App Center and they also seem to provide an spk that fetches and starts the container. As well as deals with persistent data. @vbettag: captured in design principles: we use Dockerfile to build on Synology.
+> @fbartels: For rollout via Docker Hub I get the feeling, that this should not be the goal after all. I looked at the other Docker Apps available on the Synology App Center and they also seem to provide an spk that fetches and starts the container. As well as deals with persistent data. @vbettag: captured in design principles: we use Dockerfile
 
 ### Features and Modules:
 - should have automatic Synology Mailserver Postfix integration (aka integrate ToBoso Z-Pull-V-Mail)
