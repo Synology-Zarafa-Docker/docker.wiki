@@ -1,4 +1,4 @@
-## ### Page to brainstorm on requirements for the image.
+## Page to brainstorm on requirements for the image.
 
 ## Design Principles:
 - Simple Rollout: available from the Docker Hub and Community Package Hub for Synology (SPK signed packages by cphub.net)
