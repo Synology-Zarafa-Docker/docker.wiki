@@ -24,7 +24,11 @@
 
 > @fbartels: I am against idea using Synology mySql. Zarafa benefits a lot from tuning the database, were as (especially for beginners) tuning the built in database can be hard (recreating innodb_log_file's for example). @vbettag: OK: by Default we ship a database server as well.
 
-- should mount Docker database home from "/var/services/mysql-zarafa-docker" to maintain common place plus segregate app & data
+should mount Docker database home from "/volume1/@database/mysql-docker/zarafa" with softlink "/var/services/mysql-docker-zarafa" to maintain common place plus segregate app & data
+should mount socket dir read-only either from docker host or container into zarafa container to allow connection setting via localhost to mysqld.sock
+
+> [docker run -v /run/mysqld:/run/mysqld:ro] see http://marc.merlins.org/linux/talks/DockerLocalDisk-LC2015-JP/DockerLocalDisk.pdf
+
 - should have default mysql backup script to run daily / weekly on Synology / SPK bin level (reuse, merge TosoBoso & fbartels scripts)
 
 ### Specifics for Synology SPK Package:
@@ -39,7 +43,7 @@
 ### Misc & Other Considerations:
 - should take care of Z-Push shortcoming with stalled processes due to php-fpm memory setting (verify if Synology limitation applies for nginx)
   (http://www.synology-forum.de/showthread.html?61484-Z-Push-verursacht-Probleme-mit-PHP-FPM-%28Webserver-Blockierung%29&p=491878#post491878)
-> should not be an issue as we use Z-Push in Docker container (to be verified, might have deja vue)
+> should not be an issue as we use Z-Push in Docker container (to be verified, might have deja vu)
 
 - Use a "companion app" to setup LDAP and create the vhost for the reverse proxy? Make the companion app conflict with the default mail station?
 - Or create by SPK install scripts the reverse proxy with directory settings in .hhtpaccess to "zarafa" & "z-push"
